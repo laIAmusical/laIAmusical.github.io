@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.laiamusical.twa",
+      "sha256_cert_fingerprints": [
+        "A7:FB:D8:63:D0:61:24:20:79:D2:63:EF:EA:F5:BA:F4:38:46:42:14:E4:71:AA:04:E4:7D:B6:03:BF:F9:9A:B4",
+        "18:25:4A:95:2D:3B:93:E8:98:D8:5C:42:6C:B5:3E:CB:39:8C:18:6A:81:29:64:8B:34:9E:F0:C0:F2:DD:78:C3"
+      ]
+    }
+  }
+]
